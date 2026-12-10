@@ -46,3 +46,4 @@ app.listen(config.port, () => {
 process.on('unhandledRejection', (err) => {
   console.error('Ohanterat fel:', err.message);
 });
+//bygg om igen med kommentar 
